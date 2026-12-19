@@ -1,0 +1,42 @@
+{"id": "q01", "kind": "current", "question": "How much can I spend on food each day when I'm away on business?", "gold": "expenses-2026#meals", "must_contain": ["65"]}
+{"id": "q02", "kind": "current", "question": "Will the company pay for a glass of wine with dinner?", "gold": "expenses-2026#meals", "must_contain": ["not|never|no"]}
+{"id": "q03", "kind": "current", "question": "What's the deadline for handing in my receipts after buying something?", "gold": "expenses-2026#submitting-a-claim", "must_contain": ["30"]}
+{"id": "q04", "kind": "current", "question": "Do I need proof of purchase for a $20 taxi?", "gold": "expenses-2026#submitting-a-claim", "must_contain": ["25"]}
+{"id": "q05", "kind": "current", "question": "My claim is for $3,200. Who can sign it off?", "gold": "expenses-2026#approval-limits", "must_contain": ["department head"]}
+{"id": "q06", "kind": "current", "question": "Does the company help with my broadband bill?", "gold": "expenses-2026#home-internet", "must_contain": ["40"]}
+{"id": "q07", "kind": "current", "question": "Can I fly premium economy on a 7 hour flight?", "gold": "travel-2026#flights", "must_contain": ["6"]}
+{"id": "q08", "kind": "current", "question": "Who has to agree before I fly business class?", "gold": "travel-2026#flights", "must_contain": ["chief operating officer|coo"]}
+{"id": "q09", "kind": "current", "question": "What's the most I can pay for a room in Zurich?", "gold": "travel-2026#hotels", "must_contain": ["260"]}
+{"id": "q10", "kind": "current", "question": "How far ahead should I book plane tickets?", "gold": "travel-2026#booking-window", "must_contain": ["14"]}
+{"id": "q11", "kind": "current", "question": "I want to stay the weekend after a conference. Who pays for the extra nights?", "gold": "travel-2026#personal-days-on-a-trip", "must_contain": ["employee|you|your own"]}
+{"id": "q12", "kind": "current", "question": "When am I allowed to rent a car?", "gold": "travel-2026#ground-transport", "must_contain": ["20"]}
+{"id": "q13", "kind": "current", "question": "How many holiday days do I get?", "gold": "leave-2026#annual-leave", "must_contain": ["25"]}
+{"id": "q14", "kind": "current", "question": "What happens to vacation I haven't used by the end of December?", "gold": "leave-2026#carrying-days-over", "must_contain": ["5", "31 march|march 31"]}
+{"id": "q15", "kind": "current", "question": "How long can a new father take off with full pay?", "gold": "leave-2026#parental-leave", "must_contain": ["16"]}
+{"id": "q16", "kind": "current", "question": "I've been ill for four days. Do I need to see a doctor?", "gold": "leave-2026#sick-leave", "must_contain": ["3|three"]}
+{"id": "q17", "kind": "current", "question": "My grandmother's cousin died. How much time off do I get?", "gold": "leave-2026#bereavement-leave", "must_contain": ["2|two"]}
+{"id": "q18", "kind": "current", "question": "Can I get my login codes by text message?", "gold": "security-2026#passwords-and-sign-in", "must_contain": ["not|no"]}
+{"id": "q19", "kind": "current", "question": "I left my work phone on the train. What now?", "gold": "security-2026#lost-or-stolen-devices", "must_contain": ["1 hour|one hour|an hour"]}
+{"id": "q20", "kind": "current", "question": "Is it OK to put a client list on a memory stick?", "gold": "security-2026#customer-data", "must_contain": ["not|never|no"]}
+{"id": "q21", "kind": "current", "question": "Can I ask ChatGPT to summarise a customer's support tickets?", "gold": "security-2026#ai-tools", "must_contain": ["not|never|no|only"]}
+{"id": "q22", "kind": "current", "question": "I clicked on nothing but got a weird email. What should I do with it?", "gold": "security-2026#phishing", "must_contain": ["forward|security desk"]}
+{"id": "q23", "kind": "current", "question": "Can I spend six weeks working from my parents' house abroad?", "gold": "remote-2026#working-from-another-country", "must_contain": ["30"]}
+{"id": "q24", "kind": "current", "question": "Is there money for an office chair at home?", "gold": "remote-2026#equipment", "must_contain": ["400"]}
+{"id": "q25", "kind": "current", "question": "What time do I have to be online?", "gold": "remote-2026#core-hours", "must_contain": ["10:00|10 am|10am", "15:00|3 pm|3pm"]}
+{"id": "q26", "kind": "current", "question": "How many bids do I need for a $15,000 purchase?", "gold": "purchasing-2026#choosing-a-supplier", "must_contain": ["three|3"]}
+{"id": "q27", "kind": "current", "question": "Can I just sign up for a $9 a month app?", "gold": "purchasing-2026#software-subscriptions", "must_contain": ["review"]}
+{"id": "q28", "kind": "current", "question": "How quickly do we settle invoices from a small firm?", "gold": "purchasing-2026#paying-suppliers", "must_contain": ["15"]}
+{"id": "q29", "kind": "current", "question": "A vendor sent me a $120 hamper. Can I keep it?", "gold": "purchasing-2026#gifts-from-suppliers", "must_contain": ["50"]}
+{"id": "q30", "kind": "current", "question": "How much can I spend on a conference ticket this year?", "gold": "learning-2026#training-budget", "must_contain": ["1,200|1200"]}
+{"id": "q31", "kind": "current", "question": "If I fail my AWS exam, will you pay for a retake?", "gold": "learning-2026#certification-exams", "must_contain": ["own cost|not|no"]}
+{"id": "q32", "kind": "history", "question": "What was the daily meal limit under the 2024 policy?", "gold": "expenses-2024#meals", "must_contain": ["50"]}
+{"id": "q33", "kind": "history", "question": "Before the current travel policy, when could people fly business class?", "gold": "travel-2023#flights", "must_contain": ["8"]}
+{"id": "q34", "kind": "history", "question": "How much parental leave did the old 2024 policy give the primary caregiver?", "gold": "leave-2024#parental-leave", "must_contain": ["12"]}
+{"id": "q35", "kind": "unanswerable", "question": "What is the company's dental insurance cover?", "gold": null, "must_contain": []}
+{"id": "q36", "kind": "unanswerable", "question": "How much notice do I have to give when I resign?", "gold": null, "must_contain": []}
+{"id": "q37", "kind": "unanswerable", "question": "Can I bring my dog to the office?", "gold": null, "must_contain": []}
+{"id": "q38", "kind": "unanswerable", "question": "What is the bonus percentage for senior staff?", "gold": null, "must_contain": []}
+{"id": "q39", "kind": "unanswerable", "question": "Does the company match pension contributions?", "gold": null, "must_contain": []}
+{"id": "q40", "kind": "unanswerable", "question": "What is the mileage rate for using my own car?", "gold": null, "must_contain": []}
+{"id": "q41", "kind": "unanswerable", "question": "How many days of jury duty leave are paid?", "gold": null, "must_contain": []}
+{"id": "q42", "kind": "unanswerable", "question": "Who is the head of the security desk?", "gold": null, "must_contain": []}

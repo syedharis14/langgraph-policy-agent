@@ -1,0 +1,37 @@
+[project]
+name = "langgraph-policy-agent"
+version = "0.1.0"
+description = "A LangGraph RAG agent that answers policy questions with verified quotes, or refuses."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = "MIT"
+dependencies = [
+  "langgraph>=1.3,<2",
+  "langchain>=1.7,<2",
+  "langchain-openai>=1.8,<2",
+  "fastembed>=0.10,<1",
+  "rank-bm25>=0.2.2",
+  "numpy>=2",
+  "pydantic>=2",
+]
+
+[project.scripts]
+policy-agent = "policy_agent.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9", "ruff>=0.14"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/policy_agent"]
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
